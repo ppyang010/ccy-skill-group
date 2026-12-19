@@ -1,13 +1,13 @@
 ---
-name: code-design-task-planner
+name: code-design-task-planner-by-c
 description: "代码感知的需求规划与任务拆分技能：先澄清目标，再结合现有代码验证真实入口、术语映射与实现边界；需求讨论完成后产出“功能名-desgin.md”和“功能名-task.md”，并按 DDL/DML、接口契约、接口逻辑、测试用例顺序拆分任务。全程只做分析和规划，不执行编码或业务代码修改。"
 ---
 
-# code-design-task-planner 技能
+# code-design-task-planner-by-c 技能
 
 ## 概述
 
-调用入口固定为：`/code-design-task-planner [功能]`
+调用入口固定为：`/code-design-task-planner-by-c [功能]`
 
 默认行为固定为：先澄清，再验证代码，再产出结构化计划和任务跟踪文档。语气要求“强挑战但克制”，专业、中性，不使用攻击性表达。
 
