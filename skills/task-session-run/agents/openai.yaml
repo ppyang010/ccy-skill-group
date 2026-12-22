@@ -1,0 +1,4 @@
+interface:
+  display_name: "task-session-run"
+  short_description: "仅将本次任务交给一个独立会话，后续回到当前会话，可按需验收返修"
+  default_prompt: "使用 $task-session-run 将下面的具体任务一次性交给新会话执行，后续任务仍在本会话处理。"

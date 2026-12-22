@@ -1,0 +1,4 @@
+interface:
+  display_name: "task-subagent-run"
+  short_description: "仅本次任务由主代理拆分并委派子代理执行，汇总验收后恢复当前会话默认处理"
+  default_prompt: "使用 $task-subagent-run 完成下面的具体任务，仅本次采用子代理协作，后续任务默认由当前主代理直接处理。"
